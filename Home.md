@@ -1,1 +1,27 @@
-Welcome to the quickbox-lite wiki!
+Welcome to the QuickBox Lite wiki!
+
+Everyone is welcome to edit and improve the wiki!
+
+[中文 Wiki](https://github.com/amefs/quickbox-lite/wiki/主页)
+
+# General
+
+- Frequently Asked Questions (FAQ)
+- About Installation options
+- Dashboard
+- [QuickBox Lite CLI](https://github.com/amefs/quickbox-lite/wiki/QuickBox-Lite-CLI)
+
+### Troubleshooting
+
+- QuickBox Lite Installation Failed
+- Application Installation Failed
+
+### Translation
+
+- How to translate QuickBox Lite
+
+# Developing
+
+- QuickBox Lite application port map
+- Porting a new software
+
