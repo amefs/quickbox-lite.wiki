@@ -30,7 +30,7 @@ In order for these commands to work, you must execute  `sudo su -` first then ty
 
 `box install` - Batch install applications
 
-`box install <app name>` - Install a application
+`box install <app name>` - Install a application, for more usage, type in `box install <app name> -h`
 
 `box remove <app name>` - Uninstall a application
 
@@ -39,6 +39,8 @@ In order for these commands to work, you must execute  `sudo su -` first then ty
 #### Misc Commands:
 
 `box troubleshoot ` - Generate a log for troubleshooting
+
+`box install lecert -d <domain>` - Create and install a Let's Encrypt Cert
 
 `box unban <IP adress>` - Unban blocked IP address when denyhosts or fail2ban installed
 

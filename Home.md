@@ -8,7 +8,7 @@ Everyone is welcome to edit and improve the wiki!
 
 - Frequently Asked Questions (FAQ)
 - About Installation options
-- Dashboard
+- [Dashboard](https://github.com/amefs/quickbox-lite/wiki/Dashboard)
 - [QuickBox Lite CLI](https://github.com/amefs/quickbox-lite/wiki/QuickBox-Lite-CLI)
 
 ### Troubleshooting
@@ -22,6 +22,6 @@ Everyone is welcome to edit and improve the wiki!
 
 # Developing
 
-- QuickBox Lite application port map
+- [QuickBox Lite application port map](https://github.com/amefs/quickbox-lite/wiki/QuickBox-Lite-application-port-map)
 - Porting a new software
 

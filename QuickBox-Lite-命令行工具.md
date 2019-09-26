@@ -30,7 +30,7 @@
 
 `box install` - 批量安装应用
 
-`box install <app name>` - 安装一个应用
+`box install <app name>` - 安装一个应用, 更多的高级功能可以使用 `box install <app name> -h` 查询用法
 
 `box remove <app name>` - 卸载一个应用
 
@@ -39,6 +39,8 @@
 #### 其他指令:
 
 `box troubleshoot ` - 生成日志以进行故障排查
+
+`box install lecert -d <domain>` - 创建并安装 Let's Encrypt 证书
 
 `box unban <IP adress>` - 当 denyhosts 或者 fail2ban 已安装时, 可以解除被阻止的 IP
 
