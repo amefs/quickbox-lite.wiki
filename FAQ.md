@@ -6,7 +6,7 @@ Table of Contents
 
 ------
 
-###### How to create a public download directory?
+##### How to create a public download directory?
 
 You can use nginx fancyindex to create a read-only download link:
 
@@ -30,7 +30,7 @@ please  change the `$username`  as well as `alias /home/$username/public` . You 
 
 
 
-###### How to enable the share link of File Browser?
+##### How to enable the share link of File Browser?
 
 Due to the default setting, the auth function of File Browser. You have to reenable it, and the nginx basic auth should also be disabled. Here is the manual
 
@@ -67,6 +67,6 @@ Due to the default setting, the auth function of File Browser. You have to reena
 
   
 
-###### Why the auth popup windows  keeping asking your auth info after login Flood ?
+##### Why the auth popup windows  keeping asking your auth info after login Flood ?
 
 The Flood also use Basic auth, so the Cookies will be changed after successfully authencated. For now, there is currently no fundamental solution.
