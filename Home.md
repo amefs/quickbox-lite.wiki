@@ -6,8 +6,8 @@ Everyone is welcome to edit and improve the wiki!
 
 # General
 
-- Frequently Asked Questions (FAQ)
-- About Installation options
+- [Frequently Asked Questions (FAQ)](https://github.com/amefs/quickbox-lite/wiki/FAQ)
+- [About Installation options](https://github.com/amefs/quickbox-lite/wiki/Install-Options)
 - [Dashboard](https://github.com/amefs/quickbox-lite/wiki/Dashboard)
 - [QuickBox Lite CLI](https://github.com/amefs/quickbox-lite/wiki/QuickBox-Lite-CLI)
 
