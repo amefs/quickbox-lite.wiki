@@ -2,6 +2,7 @@ Table of Contents
 
 - [How to create a public download directory?](#how-to-create-a-public-download-directory)
 - [How to enable the share link of File Browser?](#how-to-enable-the-share-link-of-file-browser)
+- [How to connect Flood to rTorrent?](#how-to-connect-flood-to-rtorrent)
 - [Why the auth popup windows  keeping asking your auth info after login Flood ?](#why-the-auth-popup-windows-keeping-asking-your-auth-info-after-login-flood-)
 
 ------
@@ -65,7 +66,18 @@ Due to the default setting, the auth function of File Browser. You have to reena
   systemctl start filebrowser@$username
   ```
 
-  
+
+
+
+##### How to connect Flood to rTorrent?
+
+When you initialize Flood, choose `unix`, and fill with following info, `$username` need to be replaced.
+
+```bash
+/var/run/$username/.rtorrent.sock
+```
+
+
 
 ##### Why the auth popup windows  keeping asking your auth info after login Flood ?
 
