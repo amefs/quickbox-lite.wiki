@@ -13,12 +13,12 @@ Everyone is welcome to edit and improve the wiki!
 
 ### Troubleshooting
 
-- QuickBox Lite Installation Failed
-- Application Installation Failed
+- [QuickBox Lite Installation Failed](https://github.com/amefs/quickbox-lite/wiki/QuickBox-Lite-Installation-Failed)
+- [Application Installation Failed](https://github.com/amefs/quickbox-lite/wiki/Application-Installation-Failed)
 
 ### Translation
 
-- How to translate QuickBox Lite
+- [How to translate QuickBox Lite](https://github.com/amefs/quickbox-lite/wiki/How-to-translate-QuickBox-Lite)
 
 # Developing
 
