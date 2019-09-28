@@ -4,6 +4,7 @@
 - [How to enable the share link of File Browser?](#how-to-enable-the-share-link-of-file-browser)
 - [How to connect Flood to rTorrent?](#how-to-connect-flood-to-rtorrent)
 - [Why the auth popup windows  keeping asking your auth info after login Flood ?](#why-the-auth-popup-windows-keeping-asking-your-auth-info-after-login-flood-)
+- [Why my torrents being rechecked after restart the BT client?](#why-my-torrents-being-rechecked-after-restart-the-bt-client)
 
 ------
 
@@ -82,3 +83,9 @@ When you initialize Flood, choose `unix`, and fill with following info, `$userna
 ##### Why the auth popup windows  keeping asking your auth info after login Flood ?
 
 The Flood also use Basic auth, so the Cookies will be changed after successfully authencated. For now, there is currently no fundamental solution.
+
+
+
+##### Why my torrents being rechecked after restart the BT client?
+
+The BT clients will record resume data periodically. When these data didn't saved into its database when closing the client, it will cause the recheck action to ensure data integrity. When you need to shutdown the client (as well as halt your server), please pause all the active torrents and wait about 5 min.
