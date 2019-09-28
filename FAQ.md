@@ -1,4 +1,4 @@
-Table of Contents
+### Table of Contents
 
 - [How to create a public download directory?](#how-to-create-a-public-download-directory)
 - [How to enable the share link of File Browser?](#how-to-enable-the-share-link-of-file-browser)
