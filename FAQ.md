@@ -5,6 +5,8 @@
 - [How to connect Flood to rTorrent?](#how-to-connect-flood-to-rtorrent)
 - [Why the auth popup windows  keeping asking your auth info after login Flood ?](#why-the-auth-popup-windows-keeping-asking-your-auth-info-after-login-flood-)
 - [Why my torrents being rechecked after restart the BT client?](#why-my-torrents-being-rechecked-after-restart-the-bt-client)
+- [How to connect my application WebUI with IP:Port?](#how-to-connect-my-application-webui-with-ipport)
+- [Why it fails to add a bunch of torrents to BT Client via WebUI?](#why-it-fails-to-add-a-bunch-of-torrents-to-bt-client-via-webui)
 
 ------
 
@@ -89,3 +91,15 @@ The Flood also use Basic auth, so the Cookies will be changed after successfully
 ##### Why my torrents being rechecked after restart the BT client?
 
 The BT clients will record resume data periodically. When these data didn't saved into its database when closing the client, it will cause the recheck action to ensure data integrity. When you need to shutdown the client (as well as halt your server), please pause all the active torrents and wait about 5 min.
+
+
+
+##### How to connect my application WebUI with IP:Port?
+
+The most applications in QuickBox Lite are using nginx reverse proxy to protect them. If you want to access your application directly, you have to modify application configuration. e.g. In qBittorrent, you need to find Web User Interface (Remote control) > IP address, change default 127.0.0.1 to 0.0.0.0. The software will be able to connected directly after saving your config.
+
+
+
+##### Why it fails to add a bunch of torrents to BT Client via WebUI?
+
+QuickBox Lite has a limit in reverse proxy. The upload file size is limited to 32MB per session. It may crash or failed when limit is exceeded. You can modify nginx configure to resolve: enlarge `client_max_body_size` in `/etc/nginx/snippets/proxy.conf` and restart nginx.
