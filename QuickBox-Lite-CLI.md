@@ -1,4 +1,4 @@
-Despite having an easy to use dashboard, some users prefer using terminal to execute certain commands. We created a powerful command line tool and show a list of all available QuickBox Lite command here.
+Despite having an easy to use dashboard, some users prefer using terminal to execute certain commands. We created a powerful command-line tool and showed a list of all available QuickBox Lite command here.
 
 In order for these commands to work, you must execute  `sudo su -` first then type in your command.
 

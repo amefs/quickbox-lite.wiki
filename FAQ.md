@@ -3,7 +3,7 @@
 - [How to create a public download directory?](#how-to-create-a-public-download-directory)
 - [How to enable the share link of File Browser?](#how-to-enable-the-share-link-of-file-browser)
 - [How to connect Flood to rTorrent?](#how-to-connect-flood-to-rtorrent)
-- [Why the auth popup windows  keeping asking your auth info after login Flood ?](#why-the-auth-popup-windows-keeping-asking-your-auth-info-after-login-flood-)
+- [Why the auth popup windows  keeping asking your auth info after login Flood?](#why-the-auth-popup-windows-keeping-asking-your-auth-info-after-login-flood)
 - [Why my torrents being rechecked after restart the BT client?](#why-my-torrents-being-rechecked-after-restart-the-bt-client)
 - [How to connect my application WebUI with IP:Port?](#how-to-connect-my-application-webui-with-ipport)
 - [Why it fails to add a bunch of torrents to BT Client via WebUI?](#why-it-fails-to-add-a-bunch-of-torrents-to-bt-client-via-webui)
@@ -74,7 +74,7 @@ Due to the default setting, the auth function of File Browser. You have to reena
 
 ##### How to connect Flood to rTorrent?
 
-When you initialize Flood, choose `unix`, and fill with following info, `$username` need to be replaced.
+When you initialize Flood, choose `Unix`, and fill with the following info, `$username` needs to be replaced.
 
 ```bash
 /var/run/$username/.rtorrent.sock
@@ -82,24 +82,24 @@ When you initialize Flood, choose `unix`, and fill with following info, `$userna
 
 
 
-##### Why the auth popup windows  keeping asking your auth info after login Flood ?
+##### Why the auth popup windows  keeping asking your auth info after login Flood?
 
-The Flood also use Basic auth, so the Cookies will be changed after successfully authencated. For now, there is currently no fundamental solution.
+The Flood also use Basic auth, so the Cookies will be changed after successfully authenticated. For now, there is currently no fundamental solution.
 
 
 
 ##### Why my torrents being rechecked after restart the BT client?
 
-The BT clients will record resume data periodically. When these data didn't saved into its database when closing the client, it will cause the recheck action to ensure data integrity. When you need to shutdown the client (as well as halt your server), please pause all the active torrents and wait about 5 min.
+BT clients record resume data periodically. When these data didn't save into its database when closing the client, it will cause the recheck action to ensure data integrity. When you need to shut down the client (as well as halt your server), please pause all the active torrents and wait about 5 min.
 
 
 
 ##### How to connect my application WebUI with IP:Port?
 
-The most applications in QuickBox Lite are using nginx reverse proxy to protect them. If you want to access your application directly, you have to modify application configuration. e.g. In qBittorrent, you need to find Web User Interface (Remote control) > IP address, change default 127.0.0.1 to 0.0.0.0. The software will be able to connected directly after saving your config.
+The most applications in QuickBox Lite are using Nginx reverse proxy to protect them. If you want to access your application directly, you have to modify the application configuration. e.g. In qBittorrent, you need to find Web User Interface (Remote control) > IP address, change default 127.0.0.1 to 0.0.0.0. The software will be able to connect directly after saving your config.
 
 
 
 ##### Why it fails to add a bunch of torrents to BT Client via WebUI?
 
-QuickBox Lite has a limit in reverse proxy. The upload file size is limited to 32MB per session. It may crash or failed when limit is exceeded. You can modify nginx configure to resolve: enlarge `client_max_body_size` in `/etc/nginx/snippets/proxy.conf` and restart nginx.
+QuickBox Lite has a limit in reverse proxy. The upload file size is limited to 32MB per session. It may crash or failed when the limit is exceeded. You can modify Nginx configure to resolve: enlarge `client_max_body_size` in `/etc/nginx/snippets/proxy.conf` and restart Nginx.

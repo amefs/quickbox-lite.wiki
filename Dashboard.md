@@ -4,11 +4,11 @@ The QuickBox Lite Dashboard has several function zones:
 
 #### zone 1
 
-In this zone, you will see all active service show it's URL here. You can quickly access them by click. You can also enable/disable a ruTorrent plugin by second Tab. Some basic commands are list in the third Tab.
+In this zone, you can see all active service shows it's URL here. You can quickly access them by click. You can also enable/disable a ruTorrent plugin by the second Tab. Some basic commands are list in the third Tab.
 
 #### zone 2
 
-In this zone, you will see network status here.
+In this zone, you can see network status here.
 
 #### zone 3
 
@@ -16,12 +16,12 @@ This widget is made for service control. You can restart/enable/disable a servic
 
 #### zone 4
 
-You can install or uninstall a application via dashboard in this zone. Some of the applications only available in CLI, you have to install them through SSH.
+You can install or uninstall an application via the dashboard in this zone. Some of the applications only available in CLI. You have to install them through SSH.
 
 #### zone 5
 
-All system status will showed here.
+All system status shows here.
 
 #### zone 6
 
-QuickBox Lite can be update by clicking `RUN UPDATER` button.
+QuickBox Lite can be updated by clicking `RUN UPDATER` button.
