@@ -15,6 +15,7 @@ Everyone is welcome to edit and improve the wiki!
 
 - [QuickBox Lite Installation Failed](https://github.com/amefs/quickbox-lite/wiki/QuickBox-Lite-Installation-Failed)
 - [Application Installation Failed](https://github.com/amefs/quickbox-lite/wiki/Application-Installation-Failed)
+- [Create an issue](https://github.com/amefs/quickbox-lite/wiki/Create-an-issue)
 
 ### Translation
 
