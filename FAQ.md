@@ -7,6 +7,7 @@
 - [Why my torrents being rechecked after restart the BT client?](#why-my-torrents-being-rechecked-after-restart-the-bt-client)
 - [How to connect my application WebUI with IP:Port?](#how-to-connect-my-application-webui-with-ipport)
 - [Why it fails to add a bunch of torrents to BT Client via WebUI?](#why-it-fails-to-add-a-bunch-of-torrents-to-bt-client-via-webui)
+- [Where is the flexget execute file?](#where-is-the-flexget-execute-file)
 
 ------
 
@@ -103,3 +104,15 @@ The most applications in QuickBox Lite are using Nginx reverse proxy to protect 
 ##### Why it fails to add a bunch of torrents to BT Client via WebUI?
 
 QuickBox Lite has a limit in reverse proxy. The upload file size is limited to 32MB per session. It may crash or failed when the limit is exceeded. You can modify Nginx configure to resolve: enlarge `client_max_body_size` in `/etc/nginx/snippets/proxy.conf` and restart Nginx.
+
+
+
+##### Where is the flexget execute file?
+
+The FlexGet is installed under user privilege. So the execution located in `/home/${username}/.local/bin`. Recommend to run `crontab` under user privilege. e.g.
+
+```bash
+# min hout  day month week  command
+  *   *     *   *     *     /home/${username}/.local/bin/flexget -c /home/${username}/.config/flexget/config.yml COMMAND
+```
+
