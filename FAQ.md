@@ -8,6 +8,7 @@
 - [How to connect my application WebUI with IP:Port?](#how-to-connect-my-application-webui-with-ipport)
 - [Why it fails to add a bunch of torrents to BT Client via WebUI?](#why-it-fails-to-add-a-bunch-of-torrents-to-bt-client-via-webui)
 - [Where is the flexget execute file?](#where-is-the-flexget-execute-file)
+- [How to add a Cloudflare CDN?](#how-to-add-a-cloudflare-cdn)
 
 ------
 
@@ -116,3 +117,82 @@ The FlexGet is installed under user privilege. So the execution located in `/hom
   *   *     *   *     *     /home/${username}/.local/bin/flexget -c /home/${username}/.config/flexget/config.yml COMMAND
 ```
 
+
+
+##### How to add a Cloudflare CDN?
+
+You need to buy a domain and create a Cloudflare account, add the domain to the Cloudflare dashboard. Make sure there is an A Record for your server. The `Proxy status` should be `Proxied`. You may find it redirect loop after enabling Cloudflare, which caused by the Nginx config problem. Please fix it with the following code:
+
+```
+domain=YOUR DOMAIN
+cat > /etc/nginx/sites-enabled/default <<NGC
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    server_name ${domain};
+
+    location /.well-known {
+      alias /srv/.well-known;
+      allow all;
+      default_type "text/plain";
+      autoindex    on;
+    }
+
+    client_max_body_size 40M;
+    server_tokens off;
+    root /srv/;
+
+    index index.html index.php index.htm;
+
+    location ~ \.php$ {
+        include snippets/fastcgi-php.conf;
+        fastcgi_pass unix:/run/php/$sock.sock;
+        fastcgi_param SCRIPT_FILENAME \$document_root\$fastcgi_script_name;
+    }
+
+    include /etc/nginx/apps/*;
+
+    location ~ /\.ht {
+        deny all;
+    }
+
+    location /fancyindex {
+
+    }
+}
+
+# SSL configuration
+server {
+    listen 443 ssl http2 default_server;
+    listen [::]:443 ssl http2 default_server;
+    server_name ${domain};
+    ssl_certificate /etc/ssl/certs/ssl-cert-snakeoil.pem;
+    ssl_certificate_key /etc/ssl/private/ssl-cert-snakeoil.key;
+    include snippets/ssl-params.conf;
+    client_max_body_size 40M;
+    server_tokens off;
+    root /srv/;
+
+    index index.html index.php index.htm;
+
+    location ~ \.php$ {
+        include snippets/fastcgi-php.conf;
+        fastcgi_pass unix:/run/php/$sock.sock;
+        fastcgi_param SCRIPT_FILENAME \$document_root\$fastcgi_script_name;
+    }
+
+    include /etc/nginx/apps/*;
+
+    location ~ /\.ht {
+        deny all;
+    }
+
+    location /fancyindex {
+
+    }
+}
+NGC
+nginx -s reload
+```
+
+After clearing the browser cache, the problem can be solved in most cases. For security, you can open SSL/TLS -> Always Use HTTPS in the Cloudflare Control Panel.
