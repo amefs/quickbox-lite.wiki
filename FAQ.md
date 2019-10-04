@@ -113,9 +113,11 @@ QuickBox Lite has a limit in reverse proxy. The upload file size is limited to 3
 The FlexGet is installed under user privilege. So the execution located in `/home/${username}/.local/bin`. Recommend to run `crontab` under user privilege. e.g.
 
 ```bash
-# min hout  day month week  command
-  *   *     *   *     *     /home/${username}/.local/bin/flexget -c /home/${username}/.config/flexget/config.yml COMMAND
+# min hour  day month week  user         command
+  *   *     *   *     *     ${username}  /home/${username}/.local/bin/flexget COMMAND
 ```
+
+Visit [Official document](https://flexget.com/CLI/execute) for more information.
 
 
 
