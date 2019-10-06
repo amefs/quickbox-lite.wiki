@@ -9,6 +9,7 @@
 - [Why it fails to add a bunch of torrents to BT Client via WebUI?](#why-it-fails-to-add-a-bunch-of-torrents-to-bt-client-via-webui)
 - [Where is the flexget execute file?](#where-is-the-flexget-execute-file)
 - [How to add a Cloudflare CDN?](#how-to-add-a-cloudflare-cdn)
+- [Where is the installation log?](#where-is-the-installation-log)
 
 ------
 
@@ -198,3 +199,9 @@ nginx -s reload
 ```
 
 After clearing the browser cache, the problem can be solved in most cases. For security, you can open SSL/TLS -> Always Use HTTPS in the Cloudflare Control Panel.
+
+
+
+##### Where is the installation log?
+
+QuickBox Lite save your application installation log under `/srv/dashboard/db/output.log`. You can run `tail -f /srv/dashboard/db/output.log` to get real-time output in a new SSH session.
