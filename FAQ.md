@@ -41,7 +41,7 @@ please  change the `$username`  as well as `alias /home/$username/public` . You 
 
 Due to the default setting, the auth function of File Browser. You have to reenable it, and the nginx basic auth should also be disabled. Here is the manual
 
-- Stop File Browser 服务 service
+- Stop File Browser service
 
   ```bash
   sudo su -
