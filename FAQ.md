@@ -10,6 +10,7 @@
 - [Where is the flexget execute file?](#where-is-the-flexget-execute-file)
 - [How to add a Cloudflare CDN?](#how-to-add-a-cloudflare-cdn)
 - [Where is the installation log?](#where-is-the-installation-log)
+- [How to install QuickBox with a proxy?](#how-to-install-quickbox-with-a-proxy)
 
 ------
 
@@ -205,3 +206,41 @@ After clearing the browser cache, the problem can be solved in most cases. For s
 ##### Where is the installation log?
 
 QuickBox Lite save your application installation log under `/srv/dashboard/db/output.log`. You can run `tail -f /srv/dashboard/db/output.log` to get real-time output in a new SSH session.
+
+
+
+##### How to install QuickBox with a proxy?
+
+Sometimes you will get installation failed caused by network problem (e.g. unstable CDN of software). You can solve it by applying a proxy. Here's a method(proxychains-ng):
+
+- compile and install the latest proxychains-ng(needs root privilege):
+
+  ```
+  cd /tmp
+  git clone https://github.com/rofl0r/proxychains-ng
+  cd proxychains-ng
+  ./configure --prefix=/usr --sysconfdir=/etc
+  make 
+  make install
+  make install-config
+  ```
+
+- configure the proxychains-ng:
+
+  ```
+  vim /etc/proxychains.conf
+  
+  quiet_mode
+  proxy_dns
+  [ProxyList]
+  socks5  127.0.0.1 6666
+  http    127.0.0.1 6666
+  
+  ```
+
+- apply proxychains-ng while installing:
+
+  ```
+  proxychains4 -q bash /etc/QuickBox/setup.sh # for QuickBox installation
+  proxychains4 -q box install novnc # for software installation
+  ```
