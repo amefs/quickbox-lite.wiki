@@ -11,6 +11,7 @@
 - [How to add a Cloudflare CDN?](#how-to-add-a-cloudflare-cdn)
 - [Where is the installation log?](#where-is-the-installation-log)
 - [How to install QuickBox with a proxy?](#how-to-install-quickbox-with-a-proxy)
+- [How to upgrade / downgrade a application?](#how-to-upgrade-downgrade-a-application)
 
 ------
 
@@ -244,3 +245,22 @@ Sometimes you will get installation failed caused by network problem (e.g. unsta
   proxychains4 -q bash /etc/QuickBox/setup.sh # for QuickBox installation
   proxychains4 -q box install novnc # for software installation
   ```
+
+
+
+##### How to upgrade / downgrade a application?
+
+The easiest way is to run `box update APP`. File Browser, Flexget, Netdata, qBittorrent, rTorrent, ruTorrent are currently supported for upgrading, and rTorrent, Deluge, qBittorrent are supported for specific versions. qBittorrent and rTorrent can be downgraded.
+
+rTorrent downgrade 0.9.8 -> 0.9.4
+
+```
+box update -v 0.9.4
+```
+
+qBittorrent downgrade 4.2.1 -> 4.1.8 (`--force` flag is required)
+
+```
+box update --qb 4.1.8 --force
+```
+

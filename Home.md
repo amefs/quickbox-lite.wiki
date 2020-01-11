@@ -26,3 +26,28 @@ Everyone is welcome to edit and improve the wiki!
 - [QuickBox Lite application port map](https://github.com/amefs/quickbox-lite/wiki/QuickBox-Lite-application-port-map)
 - Porting a new software
 
+# Reference
+
+The following are some references, regardless of ranking.
+
+https://github.com/QuickBox/QB
+
+https://quickbox.io/
+
+https://github.com/liaralabs/swizzin
+
+https://github.com/Aniverse/inexistence
+
+https://github.com/qbittorrent/qBittorrent
+
+https://github.com/jfurrow/flood
+
+https://flexget.com/
+
+https://wiki.x2go.org/
+
+http://dev.deluge-torrent.org/wiki/UserGuide
+
+https://github.com/Azure/azure-devops-utils
+
+https://github.com/KozakaiAya/libqbpasswd
