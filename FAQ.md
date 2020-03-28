@@ -126,7 +126,9 @@ Visit [Official document](https://flexget.com/CLI/execute) for more information.
 
 ##### How to add a Cloudflare CDN?
 
-You need to buy a domain and create a Cloudflare account, add the domain to the Cloudflare dashboard. Make sure there is an A Record for your server. The `Proxy status` should be `Proxied`. You may find it redirect loop after enabling Cloudflare, which caused by the Nginx config problem. Please fix it with the following code:
+You need to buy a domain and create a Cloudflare account, add the domain to the Cloudflare dashboard. Make sure there is an A Record for your server. The `Proxy status` should be `Proxied`. You may find it redirect loop after enabling Cloudflare, which caused by the Nginx config problem. You have 2 Solutions:
+
+- Fix it with the following code:
 
 ```
 domain=YOUR DOMAIN
@@ -201,6 +203,10 @@ nginx -s reload
 ```
 
 After clearing the browser cache, the problem can be solved in most cases. For security, you can open SSL/TLS -> Always Use HTTPS in the Cloudflare Control Panel.
+
+- Change Settings on Cloudflare:
+
+This problem appears at `SSL/TLS encryption mode is Flexible`, the Cloudflare will visit your server via Port 80, which will receive a redirect signal to 443 by nginx. So just change the `SSL/TLS encryption mode` to Full to use the 443 by default will solve it.
 
 
 
