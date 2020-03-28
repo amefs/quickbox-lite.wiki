@@ -255,12 +255,12 @@ The easiest way is to run `box update APP`. File Browser, Flexget, Netdata, qBit
 rTorrent downgrade 0.9.8 -> 0.9.4
 
 ```
-box update -v 0.9.4
+box update rtorrent -v 0.9.4
 ```
 
 qBittorrent downgrade 4.2.1 -> 4.1.8 (`--force` flag is required)
 
 ```
-box update --qb 4.1.8 --force
+box update qbittorrent --qb 4.1.8 --force
 ```
 
