@@ -41,7 +41,7 @@ please  change the `$username`  as well as `alias /home/$username/public` . You 
 
 ##### How to enable the share link of File Browser?
 
-Due to the default setting, the auth function of File Browser. You have to reenable it, and the nginx basic auth should also be disabled. Here is the manual
+To enable share link function, you need to disable Nginx authorization and reenable the File Browser authorization service. Here is the manual
 
 - Stop File Browser service
 
