@@ -41,7 +41,7 @@ please  change the `$username`  as well as `alias /home/$username/public` . You 
 
 ##### How to enable the share link of File Browser?
 
-To enable share link function, you need to disable Nginx authorization and reenable the File Browser authorization service. Here is the manual
+To enable share link function, you need to disable Nginx authorization and enable the File Browser authorization service. Here is the manual.
 
 - Stop File Browser service
 
@@ -65,7 +65,11 @@ To enable share link function, you need to disable Nginx authorization and reena
   #auth_basic_user_file /etc/htpasswd.d/htpasswd.$remote_user;
   ```
 
-  
+- give your username to Nginx reverse proxy:
+
+  ```bash
+  proxy_pass http://$username.filebrowser;
+  ```
 
 - restart service
 
