@@ -8,6 +8,7 @@
 - [How to connect my application WebUI with IP:Port?](#how-to-connect-my-application-webui-with-ipport)
 - [Why it fails to add a bunch of torrents to BT Client via WebUI?](#why-it-fails-to-add-a-bunch-of-torrents-to-bt-client-via-webui)
 - [Where is the flexget execute file?](#where-is-the-flexget-execute-file)
+- [How to use autoremove-torrents?](#how-to-use-autoremove-torrents)
 - [How to add a Cloudflare CDN?](#how-to-add-a-cloudflare-cdn)
 - [Where is the installation log?](#where-is-the-installation-log)
 - [How to install QuickBox with a proxy?](#how-to-install-quickbox-with-a-proxy)
@@ -117,14 +118,42 @@ QuickBox Lite has a limit in reverse proxy. The upload file size is limited to 3
 
 ##### Where is the flexget execute file?
 
-The FlexGet is installed under user privilege. So the execution located in `/home/${username}/.local/bin`. Recommend to run `crontab` under user privilege. e.g.
+~~The FlexGet is installed under user privilege. So the execution located in `/home/${username}/.local/bin`. Recommend to run `crontab` under user privilege.~~ e.g.
 
 ```bash
 # min hour  day month week  user         command
   *   *     *   *     *     ${username}  /home/${username}/.local/bin/flexget COMMAND
 ```
 
+From version 1.3.5, the FlexGet will provide with **pyenv**. The execution located in `/home/${username}/.local/flexget3/bin/flexget`. Here is an example for cronjob
+
+```bash
+crontab -e -u ${username}
+add following things(execute every minute):
+# min hour  day month week    command
+  */1 *     *   *     *       /home/${username}/.local/flexget3/bin/flexget -c /home/${username}/.config/flexget/config.yml --cron execute
+```
+
 Visit [Official document](https://flexget.com/CLI/execute) for more information.
+
+
+
+##### How to use autoremove-torrents?
+
+After installing autoremove-torrents, you will find `config.yml` under `/home/${username}/.config/autoremovetorrents`, it includes some basic use case. Visit [Official document](https://autoremove-torrents.readthedocs.io/en/latest/) for more information. You can execute with following command:
+
+```bash
+/home/${username}/.local/autoremovetorrents/bin/autoremove-torrents -c /home/${username}/.config/autoremovetorrents/config.yml -l /home/${username}/.config/autoremovetorrents/logs
+```
+
+cronjob example:
+
+```bash
+crontab -e -u ${username}
+add following things(run once every hour):
+# min hour  day month week    command
+  0   *     *   *     *       /home/${username}/.local/autoremovetorrents/bin/autoremove-torrents -c /home/${username}/.config/autoremovetorrents/config.yml -l /home/${username}/.config/autoremovetorrents/logs
+```
 
 
 
