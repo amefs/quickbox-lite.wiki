@@ -13,6 +13,7 @@
 - [Where is the installation log?](#where-is-the-installation-log)
 - [How to install QuickBox with a proxy?](#how-to-install-quickbox-with-a-proxy)
 - [How to upgrade / downgrade a application?](#how-to-upgrade-downgrade-a-application)
+- [How to connect OpenVPN?](#how-to-connect-openvpn)
 - [How to create a new OpenVPN user?](#how-to-create-a-new-openvpn-user)
 - [How to connect NFS/CIFS?](#how-to-connect-nfscifs)
 
@@ -304,6 +305,12 @@ qBittorrent downgrade 4.2.1 -> 4.1.8 (`--force` flag is required)
 ```
 box update qbittorrent --qb 4.1.8 --force
 ```
+
+
+
+##### How to connect OpenVPN?
+
+You need to install an OpenVPN Client first. The configuration file can be found in `ovpn.zip` from `OpenVPN Config` on QuickBox Dashboard. After uncompressed the file, you can get the configuration file. It can be used to start a connection. You will get an IP address in range `10.8.0.0/24`
 
 
 
