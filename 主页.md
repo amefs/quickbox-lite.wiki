@@ -51,3 +51,9 @@ http://dev.deluge-torrent.org/wiki/UserGuide
 https://github.com/Azure/azure-devops-utils
 
 https://github.com/KozakaiAya/libqbpasswd
+
+https://openmediavault.readthedocs.io/en/stable/administration/services/samba.html
+
+https://help.ubuntu.com/community/NFSv4Howto
+
+https://github.com/angristan/openvpn-install

@@ -13,6 +13,8 @@
 - [Where is the installation log?](#where-is-the-installation-log)
 - [How to install QuickBox with a proxy?](#how-to-install-quickbox-with-a-proxy)
 - [How to upgrade / downgrade a application?](#how-to-upgrade-downgrade-a-application)
+- [How to create a new OpenVPN user?](#how-to-create-a-new-openvpn-user)
+- [How to connect NFS/CIFS?](#how-to-connect-nfs-cifs)
 
 ------
 
@@ -302,4 +304,25 @@ qBittorrent downgrade 4.2.1 -> 4.1.8 (`--force` flag is required)
 ```
 box update qbittorrent --qb 4.1.8 --force
 ```
+
+
+
+##### How to create a new OpenVPN user?
+
+you have to manage the user with this script:
+
+```bash
+cd /tmp
+curl -O https://raw.githubusercontent.com/angristan/openvpn-install/master/openvpn-install.sh
+chmod +x openvpn-install.sh
+./openvpn-install.sh
+```
+You can manage users with the guide in the script.
+
+
+
+##### How to connect NFS/CIFS?
+
+- CIFS has already enabled encryption and basic authorization by default. The account is the same as the dashboard. E.g., You can connect to the server in Windows by typing `\\[your server IP address]` on the address bar in explorer.
+- NFS doesn't have a authorization function or encrypt transfer method. So I recommend to use it in LAN, or use it via OpenVPN. You can install OpenVPN and create a security connection first. When you use OpenVPN, the destination IP address is: `10.8.0.1`
 
