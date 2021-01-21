@@ -1,8 +1,10 @@
-Welcome to the QuickBox Lite wiki!
+[latest Manual](https://en.wiki.ptbox.dev/) | [最新文档](https://cn.wiki.ptbox.dev/)
 
-Everyone is welcome to edit and improve the wiki!
+~~Welcome to the QuickBox Lite wiki!~~
 
-[中文 Wiki](https://github.com/amefs/quickbox-lite/wiki/主页)
+~~Everyone is welcome to edit and improve the wiki!~~
+
+~~[中文 Wiki](https://github.com/amefs/quickbox-lite/wiki/主页)~~
 
 # General
 
