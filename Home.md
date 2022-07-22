@@ -1,4 +1,4 @@
-[latest Manual](https://en.wiki.ptbox.dev/) | [最新文档](https://cn.wiki.ptbox.dev/)
+[latest Manual](https://wiki.ptbox.dev/) | [最新文档](https://wiki.ptbox.dev/)
 
 ~~Welcome to the QuickBox Lite wiki!~~
 
